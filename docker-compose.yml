@@ -1,0 +1,7 @@
+services:
+  mc-discord-bot:
+    build: .
+    container_name: mc-discord-bot
+    restart: unless-stopped
+    env_file:
+      - .env
